@@ -1,0 +1,12 @@
+pani x = 5
+loop_adi x > 0
+    parayeda x
+    pani x = x - 1
+vere_onnum_illa
+
+cheyyu add(a, b)
+    thirichu_kodu a + b
+vere_onnum_illa
+
+pani result = poyi_nokku add(2, 3)
+parayeda result
